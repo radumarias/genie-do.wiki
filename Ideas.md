@@ -7,3 +7,4 @@
   * https://quarkus.io/guides/aws-lambda#extra-build-generated-files
   * https://quarkus.io/guides/gcp-functions#the-httpfunction-2
   * https://quarkus.io/guides/azure-functions#deploy-to-azure
+* Open application model https://oam.dev/
